@@ -1,1 +1,0 @@
-[git setup](Direct to Home page)
