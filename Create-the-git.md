@@ -1,5 +1,3 @@
-## git setup 
-
 ```md 
 git init 
 git add . 
