@@ -1,1 +1,1 @@
-[git setup](create the git)
+[git setup](Direct to Home page)
